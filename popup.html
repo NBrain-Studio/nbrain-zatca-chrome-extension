@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NBrain ZATCA &amp; UAE Validator</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><strong>NBrain ZATCA &amp; UAE Validator</strong><small>100% Offline · nbra.in</small></header>
+  <label for="tlv">ZATCA Base64 TLV Payload</label>
+  <textarea id="tlv" rows="3" placeholder="AQ1OQnJhaW4gU3R1ZGlvAg8zMTAxMjIzOTM1MDAwMDMDFDIwMjYtMTItMDZUMDA6MDA6MDBaBAYxMTUuMDAFBTE1LjAw"></textarea>
+  <button id="btn-dec" type="button">Decode ZATCA TLV</button>
+  <label for="trn">UAE 15-Digit FTA TRN</label>
+  <input id="trn" type="text" value="100452981700003">
+  <button id="btn-trn" type="button">Validate UAE TRN / TIN</button>
+  <pre id="out">Ready.</pre>
+  <script src="popup.js"></script>
+</body></html>
